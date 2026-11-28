@@ -1,31 +1,146 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>RupeeFlow – personal finance for Android</title>
-<meta name="description" content="RupeeFlow: income, expenses, accounts, credit cards, loans, installments and budgets. Local-first, works offline, no ads.">
-<link rel="stylesheet" href="assets/style.css"><link rel="icon" href="assets/icon.png"></head>
-<body><main>
-<img class="logo" src="assets/icon.png" alt="RupeeFlow logo">
-<h1>RupeeFlow</h1>
-<p>Track income, expenses, accounts, credit cards, loans, installments and budgets, all in one Android app. Your data lives on your phone, it works offline, and there are no ads.</p>
-<p><a class="btn" href="https://github.com/ravindu439/rupeeflow-app/releases/latest">Download the latest APK</a></p>
-<p class="dim">Android only. This is a private preview shared with friends and family.</p>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>RupeeFlow – personal finance app for Android</title>
+<meta name="description" content="RupeeFlow tracks income, expenses, accounts, credit cards, loans, installments and budgets. Your data stays on your phone, it works offline, and there are no ads.">
+<meta name="theme-color" content="#0E1319">
+<meta property="og:title" content="RupeeFlow – personal finance app for Android">
+<meta property="og:description" content="Income, expenses, cards, loans, installments and budgets. Local-first, offline, no ads.">
+<meta property="og:image" content="https://ravindu439.github.io/rupeeflow-app/assets/icon.png">
+<meta property="og:type" content="website">
+<link rel="icon" href="assets/icon.png">
+<link rel="stylesheet" href="assets/style.css">
+</head>
+<body>
 
-<h2>What it does</h2>
-<div class="card"><ul>
-<li>Accounts, cash and credit cards, with statements and due dates</li>
-<li>Monthly budgets, bills planner and one-time occasion budgets</li>
-<li>Loans, lending and installment plans, with reminders</li>
-<li>Analytics by category, day, account and tag</li>
-<li>Backup to your own Google Drive (a hidden app folder only you can reach)</li>
-</ul></div>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="index.html"><img src="assets/icon.png" alt="" width="32" height="32">RupeeFlow</a>
+    <nav class="nav" aria-label="Main">
+      <a class="hide-sm" href="#features">Features</a>
+      <a class="hide-sm" href="#install">Install</a>
+      <a class="hide-sm" href="#faq">FAQ</a>
+      <a href="privacy.html">Privacy</a>
+      <a class="btn small" href="https://github.com/ravindu439/rupeeflow-app/releases/latest/download/rupeeflow.apk">Download</a>
+    </nav>
+  </div>
+</header>
 
-<h2>Install</h2>
-<ol>
-<li>Open the download link above on your phone and get <b>rupeeflow.apk</b>.</li>
-<li>Open the file. Android will ask you to allow installs from your browser or files app: allow it for this once.</li>
-<li>Open RupeeFlow and sign in with Google. Sign-in names your account and enables the backup.</li>
-</ol>
-<p class="dim">While the app is in preview, Google only lets people on the tester list sign in, and asks again every 7 days. Ask the owner to add your Gmail.</p>
+<main>
+<div class="hero">
+  <div class="wrap">
+    <div>
+      <span class="eyebrow">Android · Private preview</span>
+      <h1>Know where your money <em>flows</em>.</h1>
+      <p class="lead">Track income, expenses, accounts, credit cards, loans and installments in one calm app. Your data stays on your phone, it works offline, and there are no ads.</p>
+      <div class="cta">
+        <a class="btn" href="https://github.com/ravindu439/rupeeflow-app/releases/latest/download/rupeeflow.apk">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12m0 0 5-5m-5 5-5-5M4 20h16"/></svg>
+          Download for Android
+        </a>
+        <a class="btn ghost" href="#install">How to install</a>
+      </div>
+      <p class="meta">Free APK · about 63 MB · Android 7.0 or newer · <a href="https://github.com/ravindu439/rupeeflow-app/releases">All versions</a></p>
+    </div>
 
-<nav class="dim"><a href="privacy.html">Privacy policy</a></nav>
-</main></body></html>
+    <div aria-hidden="true">
+      <div class="phone">
+        <div class="screen">
+          <div class="hi">Good evening</div>
+          <div class="hero-card">
+            <div class="lbl">Available to spend</div>
+            <div class="amt">Rs 148,200</div>
+            <div class="bar"><i></i></div>
+            <div class="row"><span>Spent this month</span><span>62% of plan</span></div>
+          </div>
+          <div class="tx"><span class="dot" style="background:rgba(239,83,80,.15)">🛒</span><span class="t">Groceries</span><span class="a neg">−4,850</span></div>
+          <div class="tx"><span class="dot" style="background:rgba(61,190,139,.15)">💼</span><span class="t">Salary</span><span class="a pos">+210,000</span></div>
+          <div class="tx"><span class="dot" style="background:rgba(142,108,239,.18)">💳</span><span class="t">Card due in 3 days</span><span class="a">18,400</span></div>
+        </div>
+      </div>
+      <p class="mock-note">Illustration with sample numbers</p>
+    </div>
+  </div>
+</div>
+
+<section id="features">
+  <div class="wrap">
+    <div class="section-head">
+      <h2>Everything your money does, in one place</h2>
+      <p>Built around how people really handle money: several accounts, a card or two, a loan, and bills that come back every month.</p>
+    </div>
+    <div class="grid f">
+      <div class="card"><span class="ico" style="--c:var(--purple)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2.5" y="5" width="19" height="14" rx="3"/><path d="M2.5 10h19M6.5 15h4"/></svg></span>
+        <h3>Accounts &amp; credit cards</h3><p>Bank, cash and emergency-fund accounts, plus cards with statements, due dates and minimum payments.</p></div>
+      <div class="card"><span class="ico" style="--c:var(--amber)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v18M16.5 7.5C16.5 6 14.5 5 12 5S7.5 6 7.5 8s2 2.5 4.5 3 4.5 1 4.5 3-2 3-4.5 3-4.5-1-4.5-2.5"/></svg></span>
+        <h3>Budgets &amp; bills</h3><p>Monthly limits per category, a bills planner you tick off, and one-time budgets for a trip or a party.</p></div>
+      <div class="card"><span class="ico" style="--c:var(--teal)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7 8h13l-3-3m3 3-3 3M17 16H4l3-3m-3 3 3 3"/></svg></span>
+        <h3>Loans &amp; lending</h3><p>Money you borrowed and money you lent, with every payment recorded and the balance always clear.</p></div>
+      <div class="card"><span class="ico" style="--c:var(--cyan)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3.5" y="5" width="17" height="15" rx="3"/><path d="M8 3v4m8-4v4M3.5 10h17M8 14.5l2 2 3.5-3.5"/></svg></span>
+        <h3>Installments</h3><p>Split a purchase into payments, from a card or an account, and watch what is paid and what is coming up.</p></div>
+      <div class="card"><span class="ico" style="--c:var(--green)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 20V10m6 10V4m6 16v-7m5 7H3"/></svg></span>
+        <h3>Clear insights</h3><p>See where the month went by category, day, account and tag, with trends that show your habits.</p></div>
+      <div class="card"><span class="ico" style="--c:var(--rose)"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 17V11a6 6 0 1 1 12 0v6l1.5 2h-15zM10 21a2 2 0 0 0 4 0"/></svg></span>
+        <h3>Gentle reminders</h3><p>A nudge the day before and on the day a bill, loan payment or card is due. Optional bank-SMS drafts, off by default.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="alt" id="privacy">
+  <div class="wrap">
+    <div class="section-head">
+      <h2>Your money stays yours</h2>
+      <p>RupeeFlow has no server of its own. Nothing about your finances is sent to us, because we never receive it.</p>
+    </div>
+    <ul class="points">
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span><b>Local-first.</b> Everything is saved on your phone and the app works offline.</span></li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span><b>Your own Drive backup.</b> Copies go to a hidden app folder in your Google Drive that only you can reach.</span></li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span><b>No ads, no trackers.</b> No analytics, and nothing sold or shared.</span></li>
+      <li><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg><span><b>You are in control.</b> Delete backups in the app, or clear the app to remove everything.</span></li>
+    </ul>
+    <p style="margin:24px 0 0"><a href="privacy.html">Read the full privacy policy →</a></p>
+  </div>
+</section>
+
+<section id="install">
+  <div class="wrap">
+    <div class="section-head">
+      <h2>Install in three steps</h2>
+      <p>RupeeFlow is shared as a direct download, so Android asks for one permission the first time.</p>
+    </div>
+    <div class="grid s">
+      <div class="card step"><span class="num">1</span><h3>Download</h3><p>On your phone, tap <b>Download for Android</b> and save <code>rupeeflow.apk</code>.</p></div>
+      <div class="card step"><span class="num">2</span><h3>Allow and open</h3><p>Open the file. When Android asks, allow installs from your browser or files app, then tap Install.</p></div>
+      <div class="card step"><span class="num">3</span><h3>Sign in</h3><p>Open RupeeFlow and sign in with Google. This names your account and turns on your Drive backup.</p></div>
+    </div>
+    <p class="note">Updating later? Download the newest version the same way and install it over the old one. Your data stays.</p>
+    <p style="margin-top:24px"><a class="btn" href="https://github.com/ravindu439/rupeeflow-app/releases/latest/download/rupeeflow.apk">Download for Android</a></p>
+  </div>
+</section>
+
+<section class="alt" id="faq">
+  <div class="wrap">
+    <div class="section-head"><h2>Questions</h2></div>
+    <div style="max-width:760px">
+      <details><summary>Why do I have to sign in with Google?</summary><p>Sign-in names your account and lets RupeeFlow back your data up to your own Google Drive, so it comes back if you change phones. The app asks only for its own hidden Drive folder, never your other files.</p></details>
+      <details><summary>Does it work offline?</summary><p>Yes. Everything is stored on the phone. The internet is used only to sign in and to upload your backup.</p></details>
+      <details><summary>Who can see my data?</summary><p>Only you. There is no RupeeFlow server. Backups sit in your own Google Drive in a folder that only this app can open.</p></details>
+      <details><summary>Will I lose my data when I update?</summary><p>No. Install the new version over the old one. If you ever change phones, sign in and choose to restore your backup.</p></details>
+      <details><summary>Which phones does it run on?</summary><p>Android 7.0 or newer with Google Play services, which is nearly every phone sold in recent years. There is no iPhone version.</p></details>
+      <details><summary>Why does Android warn me about installing?</summary><p>The app is shared as a file instead of through the Play Store, so Android asks you to allow installs from the app you downloaded it with. You can turn that permission off again afterwards.</p></details>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 RupeeFlow</span>
+    <span><a href="privacy.html">Privacy policy</a> · <a href="mailto:support.rupeeflow@gmail.com">support.rupeeflow@gmail.com</a></span>
+  </div>
+</footer>
+
+</body>
+</html>
