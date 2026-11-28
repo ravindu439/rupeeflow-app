@@ -120,3 +120,8 @@ footer a{color:var(--muted)}
   section{padding:48px 0}
 }
 @media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}
+
+/* real screenshot in the hero */
+.shot{margin:0;justify-self:center}
+.shot img{width:min(300px,100%);height:auto;border-radius:30px;border:1px solid var(--border);box-shadow:0 30px 80px rgba(0,0,0,.55)}
+.shot figcaption{text-align:center;color:var(--dim);font-size:.78rem;margin-top:12px}
