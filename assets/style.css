@@ -125,3 +125,8 @@ footer a{color:var(--muted)}
 .shot{margin:0;justify-self:center}
 .shot img{width:min(300px,100%);height:auto;border-radius:30px;border:1px solid var(--border);box-shadow:0 30px 80px rgba(0,0,0,.55)}
 .shot figcaption{text-align:center;color:var(--dim);font-size:.78rem;margin-top:12px}
+
+#wn-body ul{margin:0 0 12px;padding-left:1.2em}
+#wn-body li,#wn-body p{color:var(--muted);margin:0 0 8px}
+#wn-body>*:last-child{margin-bottom:0}
+[hidden]{display:none!important}
